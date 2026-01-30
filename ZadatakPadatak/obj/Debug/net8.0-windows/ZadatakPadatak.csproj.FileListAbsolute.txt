@@ -1,0 +1,16 @@
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\bin\Debug\net8.0-windows\ZadatakPadatak.exe
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\bin\Debug\net8.0-windows\ZadatakPadatak.deps.json
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\bin\Debug\net8.0-windows\ZadatakPadatak.runtimeconfig.json
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\bin\Debug\net8.0-windows\ZadatakPadatak.dll
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\bin\Debug\net8.0-windows\ZadatakPadatak.pdb
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.Form1.resources
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.csproj.GenerateResource.cache
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.GeneratedMSBuildEditorConfig.editorconfig
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.AssemblyInfoInputs.cache
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.AssemblyInfo.cs
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.csproj.CoreCompileInputs.cache
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.dll
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\refint\ZadatakPadatak.dll
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.pdb
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ZadatakPadatak.genruntimeconfig.cache
+D:\Novo Mapa\ZadatakPadatak\ZadatakPadatak\obj\Debug\net8.0-windows\ref\ZadatakPadatak.dll
